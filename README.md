@@ -23,7 +23,7 @@ Frontend for purchase ticket management, built with React and Vite.
 ## Installation
 
 ```bash
-git clone <repository-url>
+git clone <"https://github.com/MarioGalvez/ticket-manager-client.git">
 cd ticket-manager-client
 npm install
 ```
